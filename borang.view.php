@@ -21,6 +21,7 @@ function displayError($errors, $field) {
 
     <title>Borang Permohonan Cuti Sakit</title>
 
+    <!-- BOOTSTRAP CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 
@@ -58,9 +59,12 @@ function displayError($errors, $field) {
         <!-- BORANG PERMOHONAN -->
         <form action="proses.php" method="POST">
 
+            <!-- NAMA PENUH -->
             <div class="mb-3">
 
-                <label class="form-label">Nama Penuh</label>
+                <label class="form-label">
+                    Nama Penuh <span class="text-danger">*</span>
+                </label>
 
                 <input type="text"
                        name="nama"
@@ -71,9 +75,12 @@ function displayError($errors, $field) {
 
             </div>
 
+            <!-- NO KAD PENGENALAN -->
             <div class="mb-3">
 
-                <label class="form-label">No. Kad Pengenalan</label>
+                <label class="form-label">
+                    No. Kad Pengenalan <span class="text-danger">*</span>
+                </label>
 
                 <input type="text"
                        name="no_ic"
@@ -84,9 +91,12 @@ function displayError($errors, $field) {
 
             </div>
 
+            <!-- NO TELEFON -->
             <div class="mb-3">
 
-                <label class="form-label">No. Telefon</label>
+                <label class="form-label">
+                    No. Telefon <span class="text-danger">*</span>
+                </label>
 
                 <input type="text"
                        name="telefon"
@@ -97,9 +107,12 @@ function displayError($errors, $field) {
 
             </div>
 
+            <!-- EMAIL -->
             <div class="mb-3">
 
-                <label class="form-label">Email</label>
+                <label class="form-label">
+                    Email <span class="text-danger">*</span>
+                </label>
 
                 <input type="email"
                        name="email"
@@ -110,9 +123,12 @@ function displayError($errors, $field) {
 
             </div>
 
+            <!-- TARIKH PERMOHONAN -->
             <div class="mb-3">
 
-                <label class="form-label">Tarikh Permohonan</label>
+                <label class="form-label">
+                    Tarikh Permohonan <span class="text-danger">*</span>
+                </label>
 
                 <input type="date"
                        name="tarikh"
@@ -123,9 +139,12 @@ function displayError($errors, $field) {
 
             </div>
 
+            <!-- SEBAB PERMOHONAN -->
             <div class="mb-3">
 
-                <label class="form-label">Sebab Permohonan</label>
+                <label class="form-label">
+                    Sebab Permohonan <span class="text-danger">*</span>
+                </label>
 
                 <textarea name="sebab"
                           class="form-control"
@@ -135,6 +154,7 @@ function displayError($errors, $field) {
 
             </div>
 
+            <!-- SUMBER DATA -->
             <input type="hidden"
                    name="source"
                    value="<?= htmlspecialchars($source) ?>">
