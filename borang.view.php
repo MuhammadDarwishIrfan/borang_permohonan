@@ -1,17 +1,4 @@
 
-<?php
-// FUNGSI PAPAR ERROR
-function displayError($errors, $field) {
-
-    if (isset($errors[$field])) {
-
-        echo '<div class="text-danger small mt-1">'
-            . htmlspecialchars($errors[$field])
-            . '</div>';
-    }
-}
-?>
-
 <!DOCTYPE html>
 <html lang="ms">
 
@@ -68,10 +55,7 @@ function displayError($errors, $field) {
 
                 <input type="text"
                        name="nama"
-                       class="form-control"
-                       value="<?= htmlspecialchars($data['nama']) ?>">
-
-                <?php displayError($errors, 'nama'); ?>
+                       class="form-control">
 
             </div>
 
@@ -84,10 +68,7 @@ function displayError($errors, $field) {
 
                 <input type="text"
                        name="no_ic"
-                       class="form-control"
-                       value="<?= htmlspecialchars($data['no_ic']) ?>">
-
-                <?php displayError($errors, 'no_ic'); ?>
+                       class="form-control">
 
             </div>
 
@@ -100,10 +81,7 @@ function displayError($errors, $field) {
 
                 <input type="text"
                        name="telefon"
-                       class="form-control"
-                       value="<?= htmlspecialchars($data['telefon']) ?>">
-
-                <?php displayError($errors, 'telefon'); ?>
+                       class="form-control">
 
             </div>
 
@@ -116,10 +94,7 @@ function displayError($errors, $field) {
 
                 <input type="email"
                        name="email"
-                       class="form-control"
-                       value="<?= htmlspecialchars($data['email']) ?>">
-
-                <?php displayError($errors, 'email'); ?>
+                       class="form-control">
 
             </div>
 
@@ -132,10 +107,7 @@ function displayError($errors, $field) {
 
                 <input type="date"
                        name="tarikh"
-                       class="form-control"
-                       value="<?= htmlspecialchars($data['tarikh']) ?>">
-
-                <?php displayError($errors, 'tarikh'); ?>
+                       class="form-control">
 
             </div>
 
@@ -148,16 +120,9 @@ function displayError($errors, $field) {
 
                 <textarea name="sebab"
                           class="form-control"
-                          rows="3"><?= htmlspecialchars($data['sebab']) ?></textarea>
-
-                <?php displayError($errors, 'sebab'); ?>
+                          rows="3"></textarea>
 
             </div>
-
-            <!-- SUMBER DATA -->
-            <input type="hidden"
-                   name="source"
-                   value="<?= htmlspecialchars($source) ?>">
 
             <!-- SUBMIT BUTTON -->
             <button type="submit" class="btn btn-primary w-100">
